@@ -1,0 +1,7 @@
+{
+  // Use the .env file in the backend folder for the Python extension and load it into the integrated terminal
+  "python.envFile": "${workspaceFolder}/.env",
+  "python.terminal.useEnvFile": true,
+  // Activate virtual environment automatically in the terminal when possible
+  "python.terminal.activateEnvironment": true
+}
